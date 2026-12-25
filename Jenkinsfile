@@ -22,7 +22,7 @@ pipeline {
                         steps{
                                 script {
                     withCredentials([usernamePassword(
-                        credentialsId: 'd70d8b7c-1778-4d85-8702-66f637ef5f86',
+                        credentialsId: 'web-app',
                         passwordVariable: 'DOCKER_PASSWORD',
                         usernameVariable: 'DOCKER_USERNAME'
                     )]) {
