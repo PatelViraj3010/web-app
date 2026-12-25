@@ -44,7 +44,7 @@ pipeline {
                 stage("Update minikube image"){
 
                 steps{
-                        sh "kubectl set image deployment web-app web-app=patelviraj18x/webapp:${BUILD_NUMBER} "
+                        sh "kubectl set image deployment web-app web-app=patelviraj18x/web-app:${BUILD_NUMBER} "
                 }
                 }
 
